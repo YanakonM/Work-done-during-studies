@@ -1,0 +1,29 @@
+# Node.js
+node_modules/
+dist/
+.env
+.env.local
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.g.dart
+pubspec.lock
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Large binary files — exceed GitHub 100MB limit
+*.zip
+*.rar
+*.pdf
